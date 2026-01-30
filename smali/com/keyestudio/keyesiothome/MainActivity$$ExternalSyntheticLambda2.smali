@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/keyestudio/keyesiothome/MainActivity$$ExternalSyntheticLambda2;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/keyestudio/keyesiothome/MainActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/keyestudio/keyesiothome/MainActivity;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/keyestudio/keyesiothome/MainActivity$$ExternalSyntheticLambda2;->f$0:Lcom/keyestudio/keyesiothome/MainActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/keyestudio/keyesiothome/MainActivity$$ExternalSyntheticLambda2;->f$0:Lcom/keyestudio/keyesiothome/MainActivity;
+
+    invoke-virtual {v0}, Lcom/keyestudio/keyesiothome/MainActivity;->lambda$startHeartbeat$17$com-keyestudio-keyesiothome-MainActivity()V
+
+    return-void
+.end method
